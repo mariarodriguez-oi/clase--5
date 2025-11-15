@@ -1,0 +1,45 @@
+.box {
+    background-color: pink;
+    width: 300px;
+    padding: 10px 30px 40px 5px;
+    border: 10px solid rgb(211, 112, 224);
+
+
+}
+
+.box h1 {
+    background-color: lightblue;
+}
+
+.margin {
+    margin: 20px;
+
+}
+
+.margin2 {
+    margin: 40px;
+
+}
+
+.contenedor {
+    background-color: lightgreen;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+
+}
+
+.grid {
+    height: 100vh;
+    background-color: salmon;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+
+.item:nth-child(even) {
+    background-color: lightblue;
+    grid-column: span 2;
+
+}
